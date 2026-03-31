@@ -21,9 +21,21 @@ Application web de gestion de projets et de tâches inspirée du tableau Kanban.
 - Node.js et npm installés
 - Angular CLI : `npm install -g @angular/cli`
 
-### Lancer le projet
-1. Installer les dépendances :
-   `npm install`
-2. Lancer le serveur de développement :
-   `ng serve -o`
-3. Ouvrir le navigateur sur `http://localhost:4200`
+### Étapes pour lancer le projet
+1. Cliquer sur le bouton vert **"Code"** en haut à droite
+2. Cliquer sur **"Download ZIP"**
+3. Extraire le ZIP sur votre ordinateur
+4. Ouvrir le dossier dans VS Code
+5. Ouvrir le terminal et taper :
+```
+   npm install
+```
+6. Puis taper :
+```
+   ng serve -o
+```
+7. Le site s'ouvre automatiquement sur `http://localhost:4200`
+
+## Auteur
+YETTE Melga Jessy — M1 CSC 2025/2026
+
